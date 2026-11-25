@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b2a">
+  <meta name="description" content="ZEE Restoranta by Zainab — Good Food • Great Mood. Visit us at Ado Bayero Mall, Zoo Road, Kano, or order on WhatsApp.">
+  <title>ZEE Restoranta | By Zainab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="assets/zee-logo.png">
+</head>
+<body>
+  <div class="announcement">Freshly prepared with love <span>✦</span> Good Food • Great Mood</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ZEE Restoranta home"><img src="assets/zee-logo.png" alt="ZEE Restoranta Logo"></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">Our Story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+      <a class="nav-order" href="#menu">Explore Menu <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> GOOD FOOD • GREAT MOOD</p>
+        <h1>Good Food,<br><em>Great Mood.</em></h1>
+        <p class="hero-text">Welcome to ZEE Restoranta, where every meal is prepared with care and every visit feels special.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#menu">Discover our menu <span>→</span></a>
+          <a class="text-link" href="https://wa.me/2349060419079?text=Hello%20ZEE%20Restoranta%2C%20I%27d%20love%20to%20know%20more." target="_blank" rel="noopener">Order on WhatsApp <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon">✳</span><span><b>Fresh ingredients</b><small>Thoughtfully prepared, every time.</small></span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo" role="img" aria-label="A freshly prepared colourful meal"></div>
+        <div class="photo-tag"><span>✦</span><div><b>A taste to remember</b><small>By Zainab</small></div></div>
+        <div class="round-stamp">GOOD FOOD<br><b>GOOD MOOD</b><span>✦</span></div>
+      </div>
+      <div class="hero-bottom"><span>01 — WELCOME TO ZEE</span><a href="#about">SCROLL TO EXPLORE ↓</a></div>
+    </section>
+
+    <section class="intro section-pad" id="about">
+      <div class="intro-image">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=80" alt="A freshly prepared colourful meal" loading="lazy" decoding="async">
+        <div class="image-caption">Prepared fresh, served happy.</div>
+      </div>
+      <div class="intro-copy">
+        <p class="eyebrow">A LITTLE ABOUT US</p>
+        <h2>Good food brings<br><em>people together.</em></h2>
+        <p>ZEE Restoranta by Zainab is here to make mealtimes memorable. We care about delicious meals, quality ingredients, cleanliness, customer satisfaction and warm, attentive service.</p>
+        <p class="signature">With love, <span>Zainab</span></p>
+        <a class="under-link" href="#contact">Come say hello <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">MADE FOR YOUR CRAVINGS</p><h2>Explore our <em>menu.</em></h2></div>
+        <p>Find something delicious for your next meal. Prices and availability are confirmed directly with the restaurant.</p>
+      </div>
+      <div class="menu-tools" role="search">
+        <label class="menu-search-label" for="menu-search">Search dishes</label>
+        <input id="menu-search" type="search" placeholder="Search the menu…" autocomplete="off">
+        <div class="menu-filters" role="group" aria-label="Filter menu by category">
+          <button class="filter-button active" type="button" data-category="all" aria-pressed="true">All dishes</button>
+          <button class="filter-button" type="button" data-category="rice" aria-pressed="false">Rice &amp; Local Dishes</button>
+          <button class="filter-button" type="button" data-category="grills" aria-pressed="false">Chicken &amp; Grills</button>
+          <button class="filter-button" type="button" data-category="fast-food" aria-pressed="false">Fast Food</button>
+          <button class="filter-button" type="button" data-category="snacks" aria-pressed="false">Snacks</button>
+          <button class="filter-button" type="button" data-category="drinks" aria-pressed="false">Drinks</button>
+          <button class="filter-button" type="button" data-category="fruits" aria-pressed="false">Fruits</button>
+        </div>
+        <p class="menu-results" aria-live="polite"></p>
+      </div>
+      <div class="menu-grid">
+        <article class="food-card" data-category="rice">
+          <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=900&q=78" alt="Jollof rice served with chicken" loading="lazy" decoding="async">
+          <div class="food-info"><div><h3>Jollof Rice &amp; Chicken</h3><p>Tomato-seasoned rice served with chicken.</p></div><span class="food-price">Price on request</span></div>
+          <button class="order-dish" data-dish="Jollof Rice & Chicken">Order on WhatsApp <span>↗</span></button>
+        </article>
+        <article class="food-card" data-category="rice">
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=78" alt="Fried rice with vegetables and plantain" loading="lazy" decoding="async">
+          <div class="food-info"><div><h3>Fried Rice &amp; Plantain</h3><p>Colourful fried rice with sweet ripe plantain.</p></div><span class="food-price">Price on request</span></div>
+          <button class="order-dish" data-dish="Fried Rice & Plantain">Order on WhatsApp <span>↗</span></button>
+        </article>
+        <article class="food-card" data-category="grills">
+          <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=900&q=78" alt="Grilled chicken served with a fresh side" loading="lazy" decoding="async">
+          <div class="food-info"><div><h3>Grilled Chicken</h3><p>Seasoned chicken, grilled until golden.</p></div><span class="food-price">Price on request</span></div>
+          <button class="order-dish" data-dish="Grilled Chicken">Order on WhatsApp <span>↗</span></button>
+        </article>
+        <article class="food-card" data-category="rice">
+          <img src="https://images.unsplash.com/photo-1567337710282-00832b415979?auto=format&fit=crop&w=900&q=78" alt="A rice and local dishes meal" loading="lazy" decoding="async">
+          <div class="food-info"><div><h3>Rice &amp; Local Dishes</h3><p>Ask us which local favourites are available.</p></div><span class="food-price">Price on request</span></div>
+          <button class="order-dish" data-dish="Rice and Local Dishes">Ask what’s available <span>↗</span></button>
+        </article>
+        <article class="food-card" data-category="fast-food">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=78" alt="Burger with fresh toppings" loading="lazy" decoding="async">
+          <div class="food-info"><div><h3>ZEE Special Burger</h3><p>A delicious bite, full of flavour.</p></div><span class="food-price">Price on request</span></div>
+          <button class="order-dish" data-dish="ZEE Special Burger">Order on WhatsApp <span>↗</span></button>
+        </article>
+        <article class="food-card" data-category="fast-food">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=78" alt="Freshly baked pizza with toppings" loading="lazy" decoding="async">
+          <div class="food-info"><div><h3>Special Pizza</h3><p>Made for sharing and enjoying.</p></div><span class="food-price">Price on request</span></div>
+          <button class="order-dish" data-dish="Special Pizza">Order on WhatsApp <span>↗</span></button>
+        </article>
+        <article class="food-card" data-category="fast-food">
+          <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=900&q=78" alt="Shawarma wrap with fresh filling" loading="lazy" decoding="async">
+          <div class="food-info"><div><h3>Shawarma</h3><p>A warm wrap with a savoury filling.</p></div><span class="food-price">Price on request</span></div>
+          <button class="order-dish" data-dish="Shawarma">Order on WhatsApp <span>↗</span></button>
+        </article>
+        <article class="food-card" data-category="snacks">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=78" alt="Freshly prepared savoury snack" loading="lazy" decoding="async">
+          <div class="food-info"><div><h3>Snacks</h3><p>Ask about today’s snack selection.</p></div><span class="food-price">Price on request</span></div>
+          <button class="order-dish" data-dish="Snacks">Ask what’s available <span>↗</span></button>
+        </article>
+        <article class="food-card" data-category="drinks">
+          <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=78" alt="Fresh fruit juice in a glass" loading="lazy" decoding="async">
+          <div class="food-info"><div><h3>Fruit Juice &amp; Drinks</h3><p>Ask about available drinks and juices.</p></div><span class="food-price">Price on request</span></div>
+          <button class="order-dish" data-dish="Fruit Juice and Drinks">Ask what’s available <span>↗</span></button>
+        </article>
+      </div>
+      <p class="menu-empty" hidden>No dishes match. Try a different search or category.</p>
+      <p class="menu-hint">Menu selection and prices may change. Message us to confirm current availability and prices.</p>
+    </section>
+
+    <section class="order-steps section-pad" aria-labelledby="order-title"><p class="eyebrow">SIMPLE &amp; CONVENIENT</p><h2 id="order-title">How to <em>order.</em></h2><div class="steps-grid"><article><b>01</b><h3>Browse the menu</h3><p>Explore the dishes and find what you’re craving.</p></article><article><b>02</b><h3>Choose your meal</h3><p>Select a dish to start your order.</p></article><article><b>03</b><h3>Tap Order</h3><p>We’ll prepare a WhatsApp message with your selection.</p></article><article><b>04</b><h3>Send your request</h3><p>Confirm availability and price directly with our team.</p></article></div></section>
+
+    <section class="special-section section-pad" aria-labelledby="special-title">
+      <div class="special-copy"><p class="eyebrow">A HOUSE FAVOURITE</p><h2 id="special-title">A little something<br><em>special.</em></h2><p>Good food is best enjoyed your way. Ask us what’s freshly prepared today, and we’ll help you find a plate to love.</p><a class="button button-gold" href="https://wa.me/2349060419079?text=Hello%20ZEE%20Restoranta%2C%20what%20special%20dishes%20are%20available%20today%3F" target="_blank" rel="noopener">Ask about today’s specials <span>↗</span></a></div>
+      <div class="special-photo" role="img" aria-label="A delicious meal served fresh"></div>
+    </section>
+
+    <section class="quote-band">
+      <span class="quote-star">✳</span>
+      <p>Good food is more than a meal.<br><em>It is a moment worth enjoying.</em></p>
+      <small>ZEE RESTORANTA • BY ZAINAB</small>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="section-heading">
+        <div><p class="eyebrow">A FEAST FOR THE EYES</p><h2>Fresh from <em>our kitchen.</em></h2></div>
+        <p>A glimpse of the flavours and moments we love. Visit us to discover more.</p>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item" type="button"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=78" alt="Colourful fresh meal bowl" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=78" alt="Grilled food platter" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=78" alt="Fresh ingredients prepared for cooking" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=78" alt="Pizza fresh from the oven" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=78" alt="Burger with fresh toppings" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=78" alt="Fresh fruit juice" loading="lazy" decoding="async"></button>
+      </div>
+    </section>
+
+    <section class="why-section section-pad" aria-labelledby="why-title">
+      <p class="eyebrow">THE ZEE EXPERIENCE</p><h2 id="why-title">Why choose <em>ZEE?</em></h2>
+      <div class="why-grid"><article><span>✳</span><h3>Freshly prepared</h3><p>Meals are prepared with care for a satisfying visit.</p></article><article><span>✦</span><h3>Quality ingredients</h3><p>We value ingredients that help make every plate delicious.</p></article><article><span>♡</span><h3>Friendly service</h3><p>We’re here to help with your meal and ordering questions.</p></article><article><span>⌂</span><h3>Comfortable dining</h3><p>Enjoy a welcoming restaurant experience at Ado Bayero Mall.</p></article><article><span>◉</span><h3>WhatsApp ordering</h3><p>Ask about dishes, prices and availability from your phone.</p></article></div>
+    </section>
+
+    <section class="reviews-section section-pad" aria-labelledby="reviews-title">
+      <p class="eyebrow">KIND WORDS & COMMUNITY</p><h2 id="reviews-title">Your experience <em>matters.</em></h2>
+      <div class="review-placeholder"><span aria-hidden="true">“</span><p>Customer feedback will be featured here.</p><small>Placeholder — replace with a review shared with permission.</small></div>
+      <p class="reviews-copy">Have you visited us? Share your feedback with Zainab directly.</p>
+      <a class="under-link" href="https://wa.me/2349060419079?text=Hello%20Zainab%2C%20I%27d%20like%20to%20share%20feedback%20about%20my%20experience%20at%20ZEE%20Restoranta." target="_blank" rel="noopener">Share feedback on WhatsApp <span>↗</span></a>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow">LET'S MAKE YOU SOMETHING GOOD</p>
+        <h2>Hungry?<br><em>We’re one message away.</em></h2>
+        <p>Have a question or ready to order? Send us a message or give us a call. We’ll be happy to hear from you.</p>
+        <div class="contact-actions"><a class="button button-gold whatsapp-main" href="https://wa.me/2349060419079?text=Hello%20ZEE%20Restoranta%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Chat with us on WhatsApp <span>↗</span></a><a class="button button-outline" href="tel:+2349060419079">Call now <span>☎</span></a></div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-row"><span class="contact-icon">⌖</span><div><small>VISIT US</small><b>Ado Bayero Mall, Zoo Road,<br>Kano, Kano State, Nigeria</b><a class="directions-link" href="https://www.google.com/maps/dir/?api=1&destination=Ado+Bayero+Mall%2C+Zoo+Road%2C+Kano%2C+Kano+State%2C+Nigeria" target="_blank" rel="noopener">Get directions ↗</a></div></div>
+        <div class="contact-row"><span class="contact-icon">☎</span><div><small>CALL US</small><a href="tel:+2349060419079"><b>09060419079</b></a></div></div>
+        <div class="contact-row"><span class="contact-icon">◉</span><div><small>WHATSAPP</small><a href="https://wa.me/2349060419079?text=Hello%20ZEE%20Restoranta%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener"><b>+234 906 041 9079</b></a></div></div>
+        <div class="contact-row"><span class="contact-icon">◷</span><div><small>OPENING HOURS</small><b>Contact us for today’s hours</b></div></div>
+      </div>
+    </section>
+    <section class="map-section" aria-label="Restaurant location map"><iframe title="Map showing Ado Bayero Mall, Zoo Road, Kano" src="https://maps.google.com/maps?q=Ado%20Bayero%20Mall%2C%20Zoo%20Road%2C%20Kano%2C%20Kano%20State%2C%20Nigeria&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></section>
+  </main>
+
+  <dialog class="lightbox" aria-label="Enlarged gallery image"><button class="lightbox-close" type="button" aria-label="Close image">×</button><img alt="" loading="lazy" decoding="async"></dialog>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><img src="assets/zee-logo.png" alt="ZEE Restoranta Logo" loading="lazy" decoding="async"></a>
+    <p>Good Food <span>✦</span> Great Mood</p>
+    <small>© <span id="year"></span> ZEE Restoranta. All rights reserved.</small>
+  </footer>
+  <a class="floating-whatsapp whatsapp-main" href="https://wa.me/2349060419079?text=Hello%20ZEE%20Restoranta%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Message ZEE Restoranta on WhatsApp"><span aria-hidden="true">◉</span></a>
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <script src="script.js" defer></script>
+</body>
+</html>
